@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+.eggs/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Test artifacts
+.pytest_cache/
+.coverage
+.mypy_cache/
+
+# IQ captures — never commit (potentially sensitive / large)
+*.complex16s
+*.complex
+*.cs16
+*.cu8
+*.cs8
+*.cf32
+*.iq
+*.raw
+*.sdriq
+*.wav
+captures/
+packets/
+n2_packets/
+u3_packets/
+signals/
+
+# Local cache of pulse / intermediate data
+*.npz
+*.pkl
+pulses.*
+
+# Local config
+.env
+*.local

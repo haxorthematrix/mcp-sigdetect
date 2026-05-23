@@ -1,0 +1,20 @@
+[project]
+name = "mcp-sigdetect"
+version = "0.1.0"
+description = "MCP server implementing the SDR signal analysis playbook"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.27",
+    "numpy>=2.0",
+]
+
+[project.scripts]
+mcp-sigdetect = "sigdetect.server:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sigdetect*"]
